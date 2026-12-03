@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="lougom banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.5"/>
+  <rect x="0" y="0" width="1200" height="6" fill="url(#accent)"/>
+
+  <!-- Code brackets motif -->
+  <text x="820" y="235" font-family="Consolas, 'Courier New', monospace" font-size="220" fill="#58a6ff" opacity="0.08" font-weight="700">&lt;/&gt;</text>
+
+  <text x="70" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="88" font-weight="800" fill="#e6edf3">Hi, I'm <tspan fill="url(#accent)">lougom</tspan></text>
+  <text x="74" y="195" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#8b949e">Étudiant à Epitech · spécialisation IA</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#c9d1d9">
+    <text x="74" y="245"><tspan fill="#ff7b72">const</tspan> <tspan fill="#d2a8ff">stack</tspan> = [<tspan fill="#a5d6ff">"Python"</tspan>, <tspan fill="#a5d6ff">"n8n"</tspan>, <tspan fill="#a5d6ff">"IA"</tspan>];</text>
+  </g>
+
+  <rect x="0" y="294" width="1200" height="6" fill="url(#accent)"/>
+</svg>
